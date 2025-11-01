@@ -1,0 +1,17 @@
+digraph AdvancedDebateDAG {
+  rankdir=LR;
+  node [shape=box, style=rounded];
+  UserInput -> TopicClassifier;
+  TopicClassifier -> KnowledgeNode;
+  KnowledgeNode -> AgentA;
+  KnowledgeNode -> AgentB;
+  AgentA -> MemoryNode;
+  AgentB -> MemoryNode;
+  MemoryNode -> AgentA [label="relevant memory"];
+  MemoryNode -> AgentB [label="relevant memory"];
+  AgentA -> Validator;
+  AgentB -> Validator;
+  Validator -> MemoryNode;
+  MemoryNode -> JudgeNode;
+  JudgeNode -> Logger;
+}

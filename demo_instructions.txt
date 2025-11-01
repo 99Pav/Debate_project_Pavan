@@ -1,0 +1,7 @@
+Demo Video Script (2-4 minutes):
+
+1. Intro (10s): Explain the advanced features (topic classification, knowledge, adaptive agents, judge).
+2. Project Tour (30s): Show files and nodes folder.
+3. Run Demo (90s): Run main.py, enter multiple topics (or the default), show debate rounds, memory updates, and judge verdict.
+4. Logs & Diagram (30s): Show debate_log.txt and dag_diagram.png.
+5. Wrap-up (15s): Mention extensions (GUI, LangGraph integration, cloud deployment).

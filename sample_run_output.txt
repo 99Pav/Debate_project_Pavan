@@ -1,0 +1,71 @@
+STDOUT:
+Enter topic for debate: Starting debate between Scientist and Philosopher on: Is artificial intelligence a net benefit to society?
+(Category: Technology)
+
+[Round 1] Scientist: Scientist argues on 'Is artificial intelligence a net benefit to society?' (round 1).  Evidence: Accelerates
+innovation; Increases efficiency In short, Scientist stance stands.
+
+[Round 2] Philosopher: Philosopher argues on 'Is artificial intelligence a net benefit to society?' (round 2). In response to the
+point about 'Scientist', I note this counters that by referencing broader implications. Considerations: Risk
+of misuse; Bias and fairness issues In short, Philosopher stance stands.
+
+[Round 3] Scientist: Scientist argues on 'Is artificial intelligence a net benefit to society?' (round 3). In response to the point
+about 'Philosopher', I note this counters that by referencing broader implications. Evidence: Accelerates
+innovation; Increases efficiency In short, Scientist stance stands.
+
+[Round 4] Philosopher: Philosopher argues on 'Is artificial intelligence a net benefit to society?' (round 4). In response to the
+point about 'Scientist', I note this counters that by referencing broader implications. Considerations: Risk
+of misuse; Bias and fairness issues In short, Philosopher stance stands.
+
+[Round 5] Scientist: Scientist argues on 'Is artificial intelligence a net benefit to society?' (round 5). In response to the point
+about 'Philosopher', I note this counters that by referencing broader implications. Evidence: Accelerates
+innovation; Increases efficiency In short, Scientist stance stands.
+
+[Round 6] Philosopher: Philosopher argues on 'Is artificial intelligence a net benefit to society?' (round 6). In response to the
+point about 'Scientist', I note this counters that by referencing broader implications. Considerations: Risk
+of misuse; Bias and fairness issues In short, Philosopher stance stands.
+
+[Round 7] Scientist: Scientist argues on 'Is artificial intelligence a net benefit to society?' (round 7). In response to the point
+about 'Philosopher', I note this counters that by referencing broader implications. Evidence: Accelerates
+innovation; Increases efficiency In short, Scientist stance stands.
+
+[Round 8] Philosopher: Philosopher argues on 'Is artificial intelligence a net benefit to society?' (round 8). In response to the
+point about 'Scientist', I note this counters that by referencing broader implications. Considerations: Risk
+of misuse; Bias and fairness issues In short, Philosopher stance stands.
+
+
+[Judge] Summary and Decision:
+
+Summary of points:
+1. (Scientist) Scientist argues on 'Is artificial intelligence a net benefit to society?' (round 1).  Evidence: Accelerates
+innovation; Increases efficiency In short, Scientist stance stands.
+2. (Philosopher) Philosopher argues on 'Is artificial intelligence a net benefit to society?' (round 2). In response to the
+point about 'Scientist', I note this counters that by referencing broader implications. Considerations: Risk
+of misuse; Bias and fairness issues In short, Philosopher stance stands.
+3. (Scientist) Scientist argues on 'Is artificial intelligence a net benefit to society?' (round 3). In response to the point
+about 'Philosopher', I note this counters that by referencing broader implications. Evidence: Accelerates
+innovation; Increases efficiency In short, Scientist stance stands.
+4. (Philosopher) Philosopher argues on 'Is artificial intelligence a net benefit to society?' (round 4). In response to the
+point about 'Scientist', I note this counters that by referencing broader implications. Considerations: Risk
+of misuse; Bias and fairness issues In short, Philosopher stance stands.
+5. (Scientist) Scientist argues on 'Is artificial intelligence a net benefit to society?' (round 5). In response to the point
+about 'Philosopher', I note this counters that by referencing broader implications. Evidence: Accelerates
+innovation; Increases efficiency In short, Scientist stance stands.
+6. (Philosopher) Philosopher argues on 'Is artificial intelligence a net benefit to society?' (round 6). In response to the
+point about 'Scientist', I note this counters that by referencing broader implications. Considerations: Risk
+of misuse; Bias and fairness issues In short, Philosopher stance stands.
+7. (Scientist) Scientist argues on 'Is artificial intelligence a net benefit to society?' (round 7). In response to the point
+about 'Philosopher', I note this counters that by referencing broader implications. Evidence: Accelerates
+innovation; Increases efficiency In short, Scientist stance stands.
+8. (Philosopher) Philosopher argues on 'Is artificial intelligence a net benefit to society?' (round 8). In response to the
+point about 'Scientist', I note this counters that by referencing broader implications. Considerations: Risk
+of misuse; Bias and fairness issues In short, Philosopher stance stands.
+
+Scores: {'Scientist': 7.833333333333335, 'Philosopher': 4.800000000000001}. Heuristic judge chosen winner: Scientist.
+
+[Judge] Winner: Scientist
+
+Full log written to: /mnt/data/advanced_debate_project_v2/debate_log.txt
+
+
+STDERR:
